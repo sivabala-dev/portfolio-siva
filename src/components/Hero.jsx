@@ -4,10 +4,10 @@ function Hero() {
   const navigate = useNavigate();
 
   return (
-        <div id="/" className="flex flex-col justify-center items-center text-center px-4 min-h-screen">
+      <div id="/" className="flex flex-col justify-center items-center text-center px-4 min-h-screen">
 
       {/* Name */}
-      <h1 className="text-4xl md:text-6xl font-bold mb-4">
+      <h1 className="text-4xl md:text-6xl font-bold mb-4 hover:transition-transform duration-300 hover:scale-105">
         Hi, I'm <span className="bg-clip-text text-transparent bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 ">Siva Bala</span> 👋
       </h1>
 

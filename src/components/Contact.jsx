@@ -13,7 +13,7 @@ function Contact() {
             <img
               src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png"
               alt="contact"
-              className="w-64"
+              className="w-64 hover:transition-transform duration-300 hover:scale-105"
             />
           </div>
 

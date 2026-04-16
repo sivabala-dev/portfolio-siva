@@ -11,7 +11,7 @@ function Projects() {
       <div className="grid md:grid-cols-2 gap-8">
 
         {/* Project 1 */}
-        <div className="p-[2px] rounded-xl bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500">
+        <div className="p-[2px] rounded-xl bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 hover:scale-105 transition-transform duration-300">
           <div className="bg-gray-900 rounded-xl p-6 h-full">
 
             <h3 className="text-xl font-semibold mb-3 text-white">
@@ -24,20 +24,41 @@ function Projects() {
 
             {/* Tech Stack */}
             <div className="flex flex-wrap gap-2">
-              <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white">Java</span>
-              <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 text-white">Spring Boot</span>
-              <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 text-white">MySQL</span>
-              <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white">React</span>
-              <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 text-white">Tailwind CSS</span>
-              <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 text-white">REST API</span>
+              <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white hover:transition-transform duration-300 hover:scale-105">Java </span>
+              <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 text-white hover:transition-transform duration-300 hover:scale-105">Spring Boot</span>
+              <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 text-white hover:transition-transform duration-300 hover:scale-105">MySQL</span>
+              <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white hover:transition-transform duration-300 hover:scale-105">React</span>
+              <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 text-white hover:transition-transform duration-300 hover:scale-105">Tailwind CSS</span>
+              <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 text-white hover:transition-transform duration-300 hover:scale-105">REST API</span>
 
             </div>
 
           </div>
         </div>
 
+        <div className="p-[2px] rounded-xl bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 hover:scale-105 transition-transform duration-300">
+          <div className="bg-gray-900 rounded-xl p-6 h-full">
+
+            <h3 className="text-xl font-semibold mb-3 text-white">
+              Expense Tracker Dashboard (React Frontend)
+            </h3>
+
+            <p className="text-gray-400 mb-4">
+              A modern Expense Tracker dashboard built using React and Tailwind CSS. The application provides an interactive user interface to manage financial data, including income, expenses, and transaction history. It features dynamic charts, modal-based transaction forms, and multi-page navigation using React Router. The project focuses on clean UI/UX design and component-based architecture.
+            </p>
+
+            <div className="flex flex-wrap gap-2">
+                <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white hover:transition-transform duration-300 hover:scale-105">React.js</span>
+                <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 text-white hover:transition-transform duration-300 hover:scale-105">Tailwind CSS</span>
+              
+            </div>
+
+          </div>
+        </div>
+
+
         {/* Project 2 */}
-        <div className="p-[2px] rounded-xl bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500">
+        <div className="p-[2px] rounded-xl bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 hover:scale-105 transition-transform duration-300">
           <div className="bg-gray-900 rounded-xl p-6 h-full">
 
             <h3 className="text-xl font-semibold mb-3 text-white">
@@ -49,10 +70,10 @@ function Projects() {
             </p>
 
             <div className="flex flex-wrap gap-2">
-                <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white">Magento 2</span>
-                <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 text-white">E-commerce</span>
-                <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 text-white">MySQL</span>
-                <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white">Custom Theme/Module</span>
+                <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white hover:transition-transform duration-300 hover:scale-105">Magento 2</span>
+                <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 text-white hover:transition-transform duration-300 hover:scale-105">E-commerce</span>
+                <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 text-white hover:transition-transform duration-300 hover:scale-105">MySQL</span>
+                <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white hover:transition-transform duration-300 hover:scale-105">Custom Theme/Module</span>
               
                 
             </div>
@@ -61,7 +82,7 @@ function Projects() {
         </div>
 
         {/* Project 3 */}
-        <div className="p-[2px] rounded-xl bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500">
+        <div className="p-[2px] rounded-xl bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 hover:scale-105 transition-transform duration-300">
           <div className="bg-gray-900 rounded-xl p-6 h-full">
 
             <h3 className="text-xl font-semibold mb-3 text-white">
@@ -73,17 +94,17 @@ function Projects() {
             </p>
 
             <div className="flex flex-wrap gap-2">
-                <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white">WordPress</span>
-                <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 text-white">Elementor</span>
-                <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 text-white">Plugin</span>
-                <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white">Custom Code</span>
+                <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white hover:transition-transform duration-300 hover:scale-105">WordPress</span>
+                <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 text-white hover:transition-transform duration-300 hover:scale-105">Elementor</span>
+                <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 text-white hover:transition-transform duration-300 hover:scale-105">Plugin</span>
+                <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white hover:transition-transform duration-300 hover:scale-105">Custom Code</span>
             </div>
 
           </div>
         </div>
 
 
-         <div className="p-[2px] rounded-xl bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500">
+         <div className="p-[2px] rounded-xl bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 hover:scale-105 transition-transform duration-300">
           <div className="bg-gray-900 rounded-xl p-6 h-full">
 
             <h3 className="text-xl font-semibold mb-3 text-white">
@@ -94,9 +115,9 @@ function Projects() {
                 Designed and developed a professional responsive portfolio to showcase technical projects and skills using React.js and Tailwind CSS.
             </p>
 
-            <div className="flex flex-wrap gap-2">
-                <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white">React.js</span>
-                <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 text-white">Tailwind CSS</span>
+            <div className="flex flex-wrap gap-2 ">
+                <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 text-white hover:transition-transform duration-300 hover:scale-105">React.js</span>
+                <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 text-white hover:transition-transform duration-300 hover:scale-105">Tailwind CSS</span>
               
             </div>
 

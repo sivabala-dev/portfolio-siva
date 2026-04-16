@@ -41,12 +41,12 @@ function About() {
           {/* Skills Tags */}
           <div className="flex flex-wrap justify-center gap-3 mt-8">
 
-            <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 transition">Java</span>
-            <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 transition">Spring Boot</span>
-            <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 transition">React</span>
-            <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 transition">Tailwind CSS</span>
-            <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 transition">MySQL</span>
-            <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 transition">PostgreSQL</span>
+            <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 transition hover:scale-105">Java</span>
+            <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 transition hover:scale-105">Spring Boot</span>
+            <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 transition hover:scale-105">React</span>
+            <span className="px-3 py-1 border rounded-full text-sm bg-pink-500 transition hover:scale-105">Tailwind CSS</span>
+            <span className="px-3 py-1 border rounded-full text-sm bg-purple-500 transition hover:scale-105">MySQL</span>
+            <span className="px-3 py-1 border rounded-full text-sm bg-blue-500 transition hover:scale-105">PostgreSQL</span>
 
           </div>
 
