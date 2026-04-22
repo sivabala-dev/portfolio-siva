@@ -1,4 +1,4 @@
-import { FaEnvelope, FaPhone, FaWhatsapp, FaLinkedin } from "react-icons/fa";
+import { FaEnvelope, FaPhone, FaWhatsapp, FaLinkedin, FaGithub } from "react-icons/fa";
 
 function ContactIcons() {
   return (
@@ -36,6 +36,14 @@ function ContactIcons() {
         className="p-3 bg-gray-800 rounded-full hover:bg-purple-600 transition text-white"
       >
         <FaLinkedin />
+      </a>
+
+      <a
+      href="https://github.com/sivabala-dev"
+      target="_blank"
+      className="p-3 bg-gray-800 rounded-full hover:bg-purple-600 transition text-white"
+      >
+        <FaGithub />
       </a>
 
     </div>

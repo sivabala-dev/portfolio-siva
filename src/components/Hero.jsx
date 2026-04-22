@@ -10,11 +10,14 @@ function Hero() {
       <h1 className="text-4xl md:text-6xl font-bold mb-4 hover:transition-transform duration-300 hover:scale-105">
         Hi, I'm <span className="bg-clip-text text-transparent bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 ">Siva Bala</span> 👋
       </h1>
+      <h5 className="text-2xl mb-4">Junior Software Engineer | React JS & Spring Boot Developer</h5>
 
       {/* About (2 lines) */}
       <p className="text-lg md:text-xl text-gray-400 mb-6 max-w-xl">
-        I’m a Junior Software Engineer focused on building scalable backend systems with Java & Spring Boot, 
-        and crafting clean, modern UIs using React. 
+        I build scalable and responsive web applications using React JS and Tailwind CSS, with hands-on experience in Spring Boot backend development. 
+Skilled in REST API integration, reusable component design, and modern frontend architecture. 
+Worked on real-world projects including ERP systems, eCommerce platforms, 
+and business websites using Magento and WordPress.
       </p>
 
       {/* Buttons */}

@@ -22,8 +22,8 @@ function About() {
           <div className="space-y-4 text-gray-300 leading-relaxed text-center">
 
              <p>
-    I'm a <span className="text-white font-medium">Junior Software Engineer</span> with 1+ year of experience 
-    building scalable backend systems using <span className="text-white font-medium">Java & Spring Boot</span>.
+  I'm a <span className="text-white font-medium">Junior Software Engineer</span> with 1+ year of experience 
+    building scalable and responsible web application using <span className="text-white font-medium">React js & Tailwind CSS3</span>.
   </p>
 
   <p>

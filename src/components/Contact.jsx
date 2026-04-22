@@ -56,6 +56,14 @@ function Contact() {
             >
               💬 wa.me/917094603752
             </a>
+            <a
+              href="https://github.com/sivabala-dev"
+              target="_blank"
+              className="block hover:text-orange-400 transition"
+            >
+             🐙 github.com/sivabala-dev 
+            </a>
+
             
           </div>
 
